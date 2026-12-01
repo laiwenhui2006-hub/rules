@@ -23,22 +23,14 @@ payload:
   - '+.googletagmanager.com'
   - '+.googletagservices.com'
 
-  # ===== Google Play / GMS 下载与服务 =====
-  # 下载 CDN (关键!  Play Store APK 下载依赖这些域名)
-  - '+.gvt1.com'               # Play Store 应用下载主 CDN
-  - '+.gvt2.com'               # Play 连接性监控
-  - '+.gvt3.com'               # Play 连接性监控
-  - '+.gvt4.com'               # Play CDN 备份
+  # ===== Google Play / GMS 服务（下载 CDN 见 dev_tools） =====
   - '+.ggpht.cn'               # Play 图片 CDN (亚洲节点)
   - '+.googleapis.cn'          # Google Play 下载相关，防止解析到国内污染 IP
   - '+.services.googleapis.cn' # Play Services 中国 CDN
-  - '+.xn--ngstr-lra8j.com'   # Google Play 下载 CDN (Punycode 编码域名)
-  - '+.googlezip.net'          # Android OTA / 系统更新压缩缓存
   - '+.android.com'            # Android 核心服务
   - '+.android.clients.google.com' # Play Store APK 下载入口 (关键!)
-  - '+.gvt1-cn.com' # Play Services 中国 CDN
 
-  # ===== Google 中国服务域名别名（含下载 CDN；覆盖根域及所有子域） =====
+  # ===== Google 中国服务域名别名（下载 CDN 见 dev_tools；覆盖根域及所有子域） =====
   # 来源：v2fly/domain-list-community/data/google（2026-10-16 核对）
   - '+.2mdn-cn.net'
   - '+.admob-cn.com'
@@ -58,7 +50,6 @@ payload:
   - '+.googletraveladservices-cn.com'
   - '+.googlevads-cn.com'
   - '+.gstatic-cn.com'
-  - '+.gvt2-cn.com'
   - '+.qiao-cn.com'
   - '+.recaptcha-cn.net'
 
@@ -68,7 +59,6 @@ payload:
   - '+.googlecnapps.cn'
   - '+.gstaticcnapps.cn'
   - '+.gkecnapps.cn'
-  - '+.xn--ngstr-cn-8za9o.com'
   - '+.google.cn'
   - '+.g.cn'
   - '+.doubleclick.cn'

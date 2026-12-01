@@ -20,6 +20,18 @@ payload:
   - '+.npmjs.com'
   - '+.pypi.org'
 
+  # ===== Google Play / Android 下载 CDN =====
+  # 从 google_service / gemini_service 迁入，避免被前置规则集优先匹配。
+  - '+.gvt1.com'               # 含 redirector.gvt1.com 与下载节点
+  - '+.gvt2.com'               # 下载相关连接性监控
+  - '+.gvt3.com'               # 下载相关连接性监控
+  - '+.gvt4.com'               # 沿用现有 Google CDN 域名覆盖
+  - '+.gvt1-cn.com'            # Google 下载大陆 CDN 域名
+  - '+.gvt2-cn.com'
+  - '+.xn--ngstr-lra8j.com'     # Google Play 下载 CDN
+  - '+.xn--ngstr-cn-8za9o.com'
+  - '+.googlezip.net'          # Android OTA / 系统更新缓存
+
   # ===== Homebrew =====
   - '+.brew.sh'
   - '+.homebrew.bintray.com'

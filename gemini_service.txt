@@ -10,10 +10,6 @@ payload:
   - '+.googleusercontent.com'   # 用户内容、Play 图标/截图、Drive 附件
   - '+.usercontent.goog'        # Google 新式用户内容域
   - '+.ggpht.com'               # Play 商店图片、图标、截图
-  - '+.gvt1.com'                # Google Play / Android 下载 CDN，关键
-  - '+.gvt2.com'                # Play 连接性监控/诊断
-  - '+.gvt3.com'                # Play 连接性监控/诊断
-  - '+.gvt4.com'                # Play CDN 备份
   - '+.android.com'             # Android 官方服务
   - '+.google-analytics.com'    # Android Enterprise / 部分 GMS 依赖
   - '+.app-measurement.com'     # Firebase/Google Analytics for Apps
@@ -21,14 +17,12 @@ payload:
   - '+.firebasehosting.com'
   - '+.firebaseapp.com'
   - '+.dns.google'
-  - '+.googlezip.net'           # Android OTA / Google 系统更新缓存
   - '+.widevine.com'            # DRM
   - '+.widevinecdm.com'         # DRM
   - '+.goo.gl'                  # Google 旧短链
   - '+.g.co'                    # Google 新短链/跳转
   - '+.googleapis.cn'           # Google Play 下载，防止解析到国内污染 IP
   - '+.services.googleapis.cn'  # Play Services 中国 CDN
-  - '+.xn--ngstr-lra8j.com'    # Google Play 下载 CDN (Punycode)
   - '+.ggpht.cn'                # Play 图片 CDN (亚洲)
   - '+.googledrive.com'         # Google Drive 下载
 
